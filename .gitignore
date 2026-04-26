@@ -1,0 +1,9 @@
+﻿.idea/
+__pycache__/
+*.pyc
+.env
+VirtualEnvironment/
+venv/
+.venv/
+ml-arxiv-embeddings_1000.json
+*.zip
